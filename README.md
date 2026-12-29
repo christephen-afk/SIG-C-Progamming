@@ -3,12 +3,12 @@
 A collection of my C programming assignments and practice programs built as part of my first-year B.Tech CS/AIML coursework.
 
 ![Language](https://img.shields.io/badge/Language-C-blue.svg?style=flat-square&logo=c)
-![Programs](https://img.shields.io/badge/Programs-10-orange.svg?style=flat-square)
+![Programs](https://img.shields.io/badge/Programs-17-orange.svg?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg?style=flat-square)
 
 ---
 
-## 📂 Assignment 1: Basics & Arithmetic Operations
+## 📂 Lab 01: Basics & Arithmetic Operations (Programs 1–10)
 
 All 10 programs for this assignment are contained in [`C Programes.c`](./C%20Programes.c):
 
@@ -27,8 +27,24 @@ All 10 programs for this assignment are contained in [`C Programes.c`](./C%20Pro
 
 ---
 
+## 📂 Lab 02: Type Conversion, ASCII & Characters (Programs 11–17)
+
+All 7 programs for Lab 02 are contained in [`Lab_02.c`](./Lab_02.c):
+
+| # | Program | Description |
+|---|---|---|
+| 11 | **Celsius to Fahrenheit** | Converts temperature from Celsius to Fahrenheit |
+| 12 | **Fahrenheit to Celsius** | Converts temperature from Fahrenheit to Celsius |
+| 13 | **Days Conversion** | Converts total days into years, months, and remaining days |
+| 14 | **ASCII Value** | Finds and prints the ASCII value of a given character |
+| 15 | **Uppercase to Lowercase** | Converts an uppercase character to lowercase using ASCII |
+| 16 | **Average of Three Numbers** | Calculates the average of three input numbers |
+| 17 | **Last Digit of a Number** | Extracts the last digit of an integer using the `%` operator |
+
+---
+
 ## ⚙️ How to Compile & Run
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/christephen-afk/SIG-C-Progamming.git
+   git clone [https://github.com/christephen-afk/SIG-C-Progamming.git](https://github.com/christephen-afk/SIG-C-Progamming.git)
