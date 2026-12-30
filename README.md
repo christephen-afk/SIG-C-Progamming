@@ -29,7 +29,7 @@ All 10 programs for this assignment are contained in [`C Programes.c`](./C%20Pro
 
 ## 📂 Lab 02: Type Conversion, ASCII & Characters (Programs 11–17)
 
-All 7 programs for Lab 02 are contained in [`Lab_02.c`](./Lab_02.c):
+All 7 programs for Lab 02 are contained in [`Lab_02.c`](./cfile.c):
 
 | # | Program | Description |
 |---|---|---|
