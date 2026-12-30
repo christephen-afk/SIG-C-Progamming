@@ -29,21 +29,23 @@ int main() {
 
 // Program 13: Convert Days into Years, Months, and Days
 #include <stdio.h>
-
-int main() {
-    int total_days, years, months, days, remaining;
+int main()
+{
+    
+    int total_Days, years, months, days, remaining;
 
     printf("Enter total number of days: ");
-    scanf("%d", &total_days);
+    scanf("%d", &total_Days);
 
-    years = total_days / 365;
-    remaining = total_days % 365;
+    years = total_Days / 365;
+    remaining = total_Days % 365;
     months = remaining / 30;
     days = remaining % 30;
 
-    printf("%d days = %d year(s), %d month(s), and %d day(s)\n",
-           total_days, years, months, days);
+    printf("%d days = %d year, %d month, and %d day\n",
+           total_Days, years, months, days);
     return 0;
+    
 }
 
 
